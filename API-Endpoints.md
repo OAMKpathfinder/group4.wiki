@@ -14,6 +14,8 @@
 | Get All Users | `GET`    | `/api/admins/users`     |
 | Update a User | `PUT`    | `/api/admins/users/:id` |
 | Delete a User | `DELETE` | `/api/admins/users/:id` |
+| Get Models    | `GET`    | `/api/admins/models`    |
+| Get Model Attributes | `GET` | `/api/admins/models/:name` |
 
 ### Houses
 

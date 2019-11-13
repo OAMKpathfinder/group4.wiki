@@ -2,7 +2,7 @@ _Work in Progress_
 
 The app can be easily deployed using Docker.
 
-# **Backend** Environment Variables
+## **Backend** Environment Variables
 
 ```
 PORT=3000
@@ -17,8 +17,8 @@ POSTGRES_PORT=5432
 JWT_SECRET=thisCanBeAnyStringYouWant
 ```
 
-# **Frontend** Environment Variables
+## **Frontend** Environment Variables
 
-# **Admin Console** Environment Variables
+## **Admin Console** Environment Variables
 
-# Docker-Compose
+## Docker-Compose

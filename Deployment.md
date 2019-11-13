@@ -4,7 +4,7 @@ The app can be easily deployed using Docker.
 
 ## **Backend** Environment Variables
 
-```
+```js
 PORT=3000
 NODE_ENV=development
 

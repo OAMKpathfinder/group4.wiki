@@ -14,11 +14,11 @@ POSTGRES_PORT=5432
 
 JWT_SECRET=thisCanBeAnyStringYouWant
 ```
-
+---
 ### **Frontend** Environment Variables:
-
+---
 ### **Admin Console** Environment Variables:
-
+---
 ### Docker-Compose
 
-_This file is still under work._
+> _This file is still under work._

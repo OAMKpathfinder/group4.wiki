@@ -17,8 +17,8 @@ POSTGRES_PORT=5432
 JWT_SECRET=thisCanBeAnyStringYouWant
 ```
 
-## **Frontend** Environment Variables
+## Admin Console and Frontend
 
-## **Admin Console** Environment Variables
+These are already built with the environment variables attached. _More details soon._
 
 ## Docker-Compose

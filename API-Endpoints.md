@@ -12,6 +12,7 @@
 | ------------- | -------- | ----------------------- |
 | Create User   | `POST`   | `/api/admins/users`     |
 | Get All Users | `GET`    | `/api/admins/users`     |
+| Get User By Id | `GET`   | `/api/admins/users/:id` |
 | Update a User | `PUT`    | `/api/admins/users/:id` |
 | Delete a User | `DELETE` | `/api/admins/users/:id` |
 | Get Models    | `GET`    | `/api/admins/models`    |

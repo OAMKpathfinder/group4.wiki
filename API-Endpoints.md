@@ -1,14 +1,3 @@
-### Users
-
-| Description     | Type   | Route                                  |
-| --------------- | ------ | -------------------------------------- |
-| Sign Up         | `POST` | `/api/users/auth/signup`               |
-| Log In          | `GET`  | `/api/users/auth/login`                |
-| Get User        | `GET`  | `/api/users/:id`                       |
-| Redirect User   | `GET`  | `/api/users/confirm/:verificationCode` |
-| Regenerate Code | `GET`  | `/api/users/regenerateCode/:UsersId`   |
-
-
 ### Admin
 
 | Description          | Type     | Route                      |
@@ -20,6 +9,16 @@
 | Delete a User        | `DELETE` | `/api/admins/users/:id`    |
 | Get Models           | `GET`    | `/api/admins/models`       |
 | Get Model Attributes | `GET`    | `/api/admins/models/:name` |
+
+### Users
+
+| Description     | Type   | Route                                  |
+| --------------- | ------ | -------------------------------------- |
+| Sign Up         | `POST` | `/api/users/auth/signup`               |
+| Log In          | `GET`  | `/api/users/auth/login`                |
+| Get User        | `GET`  | `/api/users/:id`                       |
+| Redirect User   | `GET`  | `/api/users/confirm/:verificationCode` |
+| Regenerate Code | `GET`  | `/api/users/regenerateCode/:UsersId`   |
 
 ### Houses
 

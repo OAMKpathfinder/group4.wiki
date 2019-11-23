@@ -23,8 +23,10 @@
 | Description    | Type     | Route                   |
 | -------------- | -------- | ----------------------- |
 | Create House   | `POST`   | `/api/houses/`          |
+| Get House Details | `GET` | `/api/houses/`          |
 | Update a House | `PUT`    | `/api/houses/:id`       |
 | Delete a House | `DELETE` | `/api/houses/:id`       |
+| Get All User's Houses | `GET` | `/api/houses/:id`   |
 
 ---
 

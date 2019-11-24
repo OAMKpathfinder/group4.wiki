@@ -48,19 +48,20 @@
 | --------------- | ------ | -------------------------------------- |
 | Sign Up         | `POST` | `/api/users/auth/signup`               |
 | Log In          | `GET`  | `/api/users/auth/login`                |
-| Get User        | `GET`  | `/api/users/:id`                       |
+| Get User        | `GET`  | `/api/users`                           |
 | Redirect User   | `GET`  | `/api/users/confirm/:verificationCode` |
 | Regenerate Code | `GET`  | `/api/users/regenerateCode/:UsersId`   |
+| Update User     | `PUT`  | `/api/users/:id`
 
 ### Houses
 
-| Description           | Type     | Route              |
-| --------------------- | -------- | ------------------ |
-| Create House          | `POST`   | `/api/houses/`     |
-| Get House Details     | `GET`    | `/api/houses/`     |
-| Update a House        | `PUT`    | `/api/houses/:id`  |
-| Delete a House        | `DELETE` | `/api/houses/:id`  |
-| Get All User's Houses | `GET`    | `/api/houses/:id`  |
+| Description                | Type     | Route                  |
+| -------------------------- | -------- | ---------------------- |
+| Create House               | `POST`   | `/api/houses/`         |
+| Get House With Details     | `GET`    | `/api/houses/`         |
+| Update a House             | `PUT`    | `/api/houses/:id`      |
+| Delete a House             | `DELETE` | `/api/houses/:id`      |
+| Get All User's Houses      | `GET`    | `/api/houses/user/:id` |
 
 ### House-Details
 

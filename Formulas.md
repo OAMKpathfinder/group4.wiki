@@ -8,7 +8,7 @@ Where:
 
 ---
 
-### U = material thickness / &lambda;
+### U = &lambda / material thickness;
 
 Where:
 - &lambda; is Thermal Conductivity of the material **[W/m*K]**

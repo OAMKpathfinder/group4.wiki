@@ -1,8 +1,8 @@
-![Database Design](https://i.imgur.com/hW37kJa.png)
+![Database Design](https://i.imgur.com/ZidBDA0.png)
 
 <!-- 
 
 You can find the database diagram here.
-https://dbdiagram.io/d/5de01f3cedf08a25543e7f2a
+https://dbdiagram.io/d/5dc1b46fedf08a25543d8e47
 
 -->

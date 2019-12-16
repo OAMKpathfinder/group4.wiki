@@ -1,4 +1,3 @@
-Click [here](https://i.imgur.com/ZidBDA0.png) for the image.
 ![Database Design](https://i.imgur.com/ZidBDA0.png)
 
 <!-- 

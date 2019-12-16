@@ -1,87 +1,123 @@
-### Admin
+### Admins
+        get    [/api/admins/models]
 
-| Description             | Type      | Route                                    |
-| ----------------------- | --------- | ---------------------------------------- |
-| Get Models              | `GET`     | `/api/admins/models`                     |
-| Get Attributes          | `GET`     | `/api/admins/models/:name/attrs`         |
-| Create User             | `POST`    | `/api/admins/models/users`               |
-| Get All Users           | `GET`     | `/api/admins/models/users`               |
-| Get User                | `GET`     | `/api/admins/models/users/:id`           |
-| Update a User           | `PUT`     | `/api/admins/models/users/:id`           |
-| Delete a User           | `DELETE`  | `/api/admins/models/users/:id`           |
-| Create Thermal Bridge   | `POST`    | `/api/admins/models/thermal-bridges`     |
-| Get All Thermal Bridges | `GET`     | `/api/admins/models/thermal-bridges`     |
-| Update Thermal Bridge   | `PUT`     | `/api/admins/models/thermal-bridges/:id` |
-| Delete Thermal Bridge   | `DELETE`  | `/api/admins/models/thermal-bridges/:id` |
-| Create Material         | `POST`    | `/api/admins/models/materials`           |
-| Get All Materials       | `GET`     | `/api/admins/models/materials`           |
-| Update Material         | `PUT`     | `/api/admins/models/materials/:id`       |
-| Delete Material         | `DELETE`  | `/api/admins/models/materials/:id`       |
-| Create Location         | `POST`    | `/api/admins/models/locations`           |
-| Get All Locations       | `GET`     | `/api/admins/models/locations`           |
-| Update Location         | `PUT`     | `/api/admins/models/locations/:id`       |
-| Delete Location         | `DELETE`  | `/api/admins/models/locations/:id`       |
-| Create House            | `POST`    | `/api/admins/models/houses`              |
-| Get All Houses          | `GET`     | `/api/admins/models/houses`              |
-| Update House            | `PUT`     | `/api/admins/models/houses/:id`          |
-| Delete House            | `DELETE`  | `/api/admins/models/houses/:id`          |
-| Create House-Part       | `POST`    | `/api/admins/models/house-parts`         |
-| Get All House's-Parts   | `GET`     | `/api/admins/models/house-parts`         |
-| Update House-Part       | `PUT`     | `/api/admins/models/house-parts/:id`     |
-| Delete House-Part       | `DELETE`  | `/api/admins/models/house-parts/:id`     |
-| Create House-Detail     | `POST`    | `/api/admins/models/house-details`       |
-| Get All House's-Details | `GET`     | `/api/admins/models/house-details`       |
-| Update House-Detail     | `PUT`     | `/api/admins/models/house-details/:id`   |
-| Delete House-Detail     | `DELETE`  | `/api/admins/models/house-details/:id`   |
-| Create Heating-System   | `POST`    | `/api/admins/models/heating-systems`     |
-| Get All Heating-Systems | `GET`     | `/api/admins/models/heating-systems`     |
-| Update Heating-System   | `PUT`     | `/api/admins/models/heating-systems/:id` |
-| Delete Heating-System   | `DELETE`  | `/api/admins/models/heating-systems/:id` |
-| Create Default          | `POST`    | `/api/admins/models/defaults`            |
-| Get All Defaults        | `GET`     | `/api/admins/models/defaults`            |
-| Update Default          | `PUT`     | `/api/admins/models/defaults/:id`        |
-| Delete Default          | `DELETE`  | `/api/admins/models/defaults/:id`        |
+### Admins > Files
+        post    [/api/admins/files/]
+        get     [/api/admins/files/]
 
-### Users
+### Admins > Models > Defaults
+        post    [/api/admins/models/defaults/]
+        get     [/api/admins/models/defaults/]
+        delete  [/api/admins/models/defaults/:id]
+        put     [/api/admins/models/defaults/:id]
 
-| Description     | Type   | Route                                  |
-| --------------- | ------ | -------------------------------------- |
-| Sign Up         | `POST` | `/api/users/auth/signup`               |
-| Log In          | `GET`  | `/api/users/auth/login`                |
-| Get User        | `GET`  | `/api/users`                           |
-| Redirect User   | `GET`  | `/api/users/confirm/:verificationCode` |
-| Regenerate Code | `GET`  | `/api/users/regenerateCode/:UsersId`   |
-| Update User     | `PUT`  | `/api/users/:id`
+### Admins > Models > Heating-systems
+        get     [/api/admins/models/heating-systems/]
+        post    [/api/admins/models/heating-systems/]
+        put     [/api/admins/models/heating-systems/:id]
+        delete  [/api/admins/models/heating-systems/:id]
+
+### Admins > Models > House-details
+        get     [/api/admins/models/house-details/]
+        post    [/api/admins/models/house-details/]
+        put     [/api/admins/models/house-details/:id]
+        delete  [/api/admins/models/house-details/:id]
+
+### Admins > Models > House-parts
+        get     [/api/admins/models/house-parts/]
+        post    [/api/admins/models/house-parts/]
+        put     [/api/admins/models/house-parts/:id]
+        delete  [/api/admins/models/house-parts/:id]
+
+### Admins > Models > Houses
+        get     [/api/admins/models/houses/]
+        post    [/api/admins/models/houses/]
+        put     [/api/admins/models/houses/:id]
+        delete  [/api/admins/models/houses/:id]
+
+### Admins > Models > Locations
+        get     [/api/admins/models/locations/]
+        post    [/api/admins/models/locations/]
+        put     [/api/admins/models/locations/:id]
+        delete  [/api/admins/models/locations/:id]
+
+### Admins > Models > Materials
+        get     [/api/admins/models/materials/]
+        post    [/api/admins/models/materials/]
+        put     [/api/admins/models/materials/:id]
+        delete  [/api/admins/models/materials/:id]
+
+### Admins > Models > Pages
+        get     [/api/admins/models/pages/]
+        post    [/api/admins/models/pages/]
+        put     [/api/admins/models/pages/:id]
+        delete  [/api/admins/models/pages/:id]
+
+### Admins > Models > Part-materials
+        get     [/api/admins/models/part-materials/]
+        post    [/api/admins/models/part-materials/]
+        delete  [/api/admins/models/part-materials/:id]
+
+### Admins > Models > Part-types
+        get     [/api/admins/models/part-types/]
+        post    [/api/admins/models/part-types/]
+        put     [/api/admins/models/part-types/:id]
+        delete  [/api/admins/models/part-types/:id]
+
+### Admins > Models > Thermal-bridges
+        get     [/api/admins/models/thermal-bridges/]
+        post    [/api/admins/models/thermal-bridges/]
+        put     [/api/admins/models/thermal-bridges/:id]
+        delete  [/api/admins/models/thermal-bridges/:id]
+
+### Admins > Models > Users
+        get     [/api/admins/models/users/]
+        post    [/api/admins/models/users/]
+        get     [/api/admins/models/users/:id]
+        put     [/api/admins/models/users/:id]
+        delete  [/api/admins/models/users/:id]
+
+### Defaults
+        get     [/api/defaults/]
+        get     [/api/heating-systems/]
+
+### House-parts
+        get     [/api/house-parts/]
 
 ### Houses
+        post    [/api/houses/]
+        get     [/api/houses/user]
+        get     [/api/houses/:id]
+        delete  [/api/houses/:id]
+        patch   [/api/houses/:id]
 
-| Description                | Type     | Route                  |
-| -------------------------- | -------- | ---------------------- |
-| Create House               | `POST`   | `/api/houses/`         |
-| Get House With Details     | `GET`    | `/api/houses/`         |
-| Update a House             | `PUT`    | `/api/houses/:id`      |
-| Delete a House             | `DELETE` | `/api/houses/:id`      |
-| Get All User's Houses      | `GET`    | `/api/houses/user/:id` |
+### Houses-details
+        post    [/api/houses-details/]
+        get     [/api/houses-details/:id]
+        delete  [/api/houses-details/:id]
+        patch   [/api/houses-details/:id]
 
-### House-Details
+### Locations
+        get     [/api/locations/]
 
-| Description           | Type     | Route                     |
-| --------------------- | -------- | ------------------------- |
-| Get All House Details | `GET`    | `/api/houses-details/:id` |
-| Add House Detail      | `POST`   | `/api/houses-details/:id` |
-| Delete House Detail   | `DELETE` | `/api/houses-details/:id` |
-| Update House Detail   | `UPDATE` | `/api/houses-details/:id` |     
+### Materials
+        get     [/api/materials/]
 
-### Thermal-Bridges
+### Part-types
+        get     [/api/part-types/:id]
+        get     [/api/part-types/:id/upgrade]
+        get     [/api/part-types/:id/cost]
 
-| Description             | Type     | Route                      |
-| ----------------------- | -------- | -------------------------- |
-| Get All Thermal Bridges | `GET`    | `/api/thermal-bridges/:id` |
-| Add Thermal Bridge      | `POST`   | `/api/thermal-bridges/:id` |
-| Delete Thermal Bridge   | `DELETE` | `/api/thermal-bridges/:id` |
-| Update Thermal Bridge   | `UPDATE` | `/api/thermal-bridges/:id` |     
+### Thermal-bridges
+        get     [/api/thermal-bridges/:id]
+        post    [/api/thermal-bridges/:id]
+        put     [/api/thermal-bridges/:id]
+        delete  [/api/thermal-bridges/:id]
 
-
----
-
-TBD - Rest of endpoints
+### Users
+        get     [/api/users/]
+        put     [/api/users/:id]
+        post    [/api/users/auth/signup]
+        post    [/api/users/auth/login]
+        get     [/api/users/confirm/:verificationCode]
+        get     [/api/users/regenerateCode/:UsersId]
